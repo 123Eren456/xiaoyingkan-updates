@@ -1,22 +1,13 @@
 {
  "version": "1.16.10",
- "notes": "云端总部直连：更新源直读仓库最新版，三端发布即收到（附分片下载）",
- "date": "2026-12-30",
+ "notes": "单包直下：三端各一个完整安装包（不再分片）",
+ "date": "2026-12-31",
  "platforms": {
   "darwin-x64": {
    "file": "小鹰看看-1.16.10-mac-x64.zip",
    "sha256": "e008df9eb03588af104aaa1fe2464a94b60f3f164e0bf519f0d47d90a8cad0a6",
    "size": 120938486,
-   "parts": [
-    {
-     "url": "https://aka.doubaocdn.com/s/aCgWnR9lYv",
-     "size": 60469243
-    },
-    {
-     "url": "https://aka.doubaocdn.com/s/3DAUBO4hnk",
-     "size": 60469243
-    }
-   ]
+   "url": "https://aka.doubaocdn.com/s/N0Vxhov8Co"
   },
   "darwin-arm64": {
    "file": "小鹰看看-1.16.10-mac-arm64.zip",
@@ -28,16 +19,7 @@
    "file": "小鹰看看-1.16.10-win-x64.zip",
    "sha256": "29d37b4a485e394453d4203b15c024fff030954bc6f1bda7523a914c950dfca7",
    "size": 118004898,
-   "parts": [
-    {
-     "url": "https://aka.doubaocdn.com/s/OjmxLPUGTK",
-     "size": 59002449
-    },
-    {
-     "url": "https://aka.doubaocdn.com/s/NSCYI3uiM9",
-     "size": 59002449
-    }
-   ]
+   "url": "https://aka.doubaocdn.com/s/2acKfFVJpX"
   }
  },
  "file": "小鹰看看-1.16.10-mac-x64.zip",
