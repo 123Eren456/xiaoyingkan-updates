@@ -1,47 +1,46 @@
 {
-  "version": "1.16.8",
-  "notes": "接上云端总部：GitHub 固定地址 + 三端同源更新，Mac/Windows 自动下载并重启；界面语言包瘦身",
-  "date": "2026-12-30",
-  "platforms": {
-    "darwin-x64": {
-      "file": "小鹰看看-1.16.8-mac-x64.zip",
-      "sha256": "935fd1bd89f32762e24eee992ed2d4ce8df61c98856bed500dec8e9671cfe943",
-      "size": 120938061,
-      "parts": [
-        {
-          "url": "https://aka.doubaocdn.com/s/fQnz5BXTRU",
-          "size": 60469030,
-          "sha256": "d46da96882d95b947aed389e0dc550f6f9e676106f5f04390eabb584b375a8be"
-        },
-        {
-          "url": "https://aka.doubaocdn.com/s/RPAQPLS7TV",
-          "size": 60469031,
-          "sha256": "55779ae871cccae4b39cd034663279ed818cb03d9bc513b2d81a33d31ad58f0e"
-        }
-      ]
+ "version": "1.16.8",
+ "notes": "接上云端总部：GitHub 固定地址 + 三端同源更新（大包分片下载），Mac/Windows 自动下载并重启",
+ "date": "2026-12-30",
+ "platforms": {
+  "darwin-x64": {
+   "file": "小鹰看看-1.16.8-mac-x64.zip",
+   "sha256": "c0647eb99d9f7c892c291cdc53b48fffe986f4a8715669188bb59c3694d6d7c5",
+   "size": 120938065,
+   "parts": [
+    {
+     "url": "https://aka.doubaocdn.com/s/Ds7qvGbj4i",
+     "size": 60469032
     },
-    "darwin-arm64": {
-      "file": "小鹰看看-1.16.8-mac-arm64.zip",
-      "sha256": "faa61265eebe53f9882412f93300773a989408cf2bdae10a8ddcc7e78519c1e6",
-      "size": 114306208,
-      "url": "https://aka.doubaocdn.com/s/Ivm3HXdMIb"
-    },
-    "win32-x64": {
-      "file": "小鹰看看-1.16.8-win-x64.zip",
-      "sha256": "c96ba132b4c349b3983f2d20ecc57571b9c5075a839903cc9eaa212732bf165c",
-      "size": 118004464,
-      "parts": [
-        {
-          "url": "https://aka.doubaocdn.com/s/VFlfJc23TO",
-          "size": 59002232,
-          "sha256": "6e12d2a7dc92f0fdf89ff45ee1fabb51f8d6ffed22cc58270be0253fe263ed3e"
-        },
-        {
-          "url": "https://aka.doubaocdn.com/s/7XCQhzV109",
-          "size": 59002232,
-          "sha256": "27c4bc0d4477bd95ecf36314f57ccd585493be6d67b8779caf3e6196a176d68e"
-        }
-      ]
+    {
+     "url": "https://aka.doubaocdn.com/s/jjWRfsor6e",
+     "size": 60469033
     }
+   ]
+  },
+  "darwin-arm64": {
+   "file": "小鹰看看-1.16.8-mac-arm64.zip",
+   "sha256": "3114c25cdd49130b4cea48c356fedd187eb532c2381e07752e87d0037af9227a",
+   "size": 114306210,
+   "url": "https://aka.doubaocdn.com/s/XdUK4gXPob"
+  },
+  "win32-x64": {
+   "file": "小鹰看看-1.16.8-win-x64.zip",
+   "sha256": "57bf3e9c974a7870719823b2b0303575081144037f8aca18aa13a9847b8ba44f",
+   "size": 118004469,
+   "parts": [
+    {
+     "url": "https://aka.doubaocdn.com/s/iuvkvVDCfG",
+     "size": 59002234
+    },
+    {
+     "url": "https://aka.doubaocdn.com/s/VSd4mM1UZN",
+     "size": 59002235
+    }
+   ]
   }
+ },
+ "file": "小鹰看看-1.16.8-mac-x64.zip",
+ "sha256": "c0647eb99d9f7c892c291cdc53b48fffe986f4a8715669188bb59c3694d6d7c5",
+ "size": 120938065
 }
