@@ -1,46 +1,46 @@
 {
- "version": "1.16.8",
- "notes": "接上云端总部：GitHub 固定地址 + 三端同源更新（大包分片下载），Mac/Windows 自动下载并重启",
+ "version": "1.16.9",
+ "notes": "云端总部上线：多线路取更新，三端（Mac 英特尔/苹果芯片、Windows）同源自动更新",
  "date": "2026-12-30",
  "platforms": {
   "darwin-x64": {
-   "file": "小鹰看看-1.16.8-mac-x64.zip",
-   "sha256": "c0647eb99d9f7c892c291cdc53b48fffe986f4a8715669188bb59c3694d6d7c5",
-   "size": 120938065,
+   "file": "小鹰看看-1.16.9-mac-x64.zip",
+   "sha256": "f0831ddf40bae7520bd88a0e4ab77777c33cd99275d251dd96fccd9644503ebc",
+   "size": 120938373,
    "parts": [
     {
-     "url": "https://aka.doubaocdn.com/s/Ds7qvGbj4i",
-     "size": 60469032
+     "url": "https://aka.doubaocdn.com/s/kvbtObm1iZ",
+     "size": 60469186
     },
     {
-     "url": "https://aka.doubaocdn.com/s/jjWRfsor6e",
-     "size": 60469033
+     "url": "https://aka.doubaocdn.com/s/VkV7OwclXp",
+     "size": 60469187
     }
    ]
   },
   "darwin-arm64": {
-   "file": "小鹰看看-1.16.8-mac-arm64.zip",
-   "sha256": "3114c25cdd49130b4cea48c356fedd187eb532c2381e07752e87d0037af9227a",
-   "size": 114306210,
-   "url": "https://aka.doubaocdn.com/s/XdUK4gXPob"
+   "file": "小鹰看看-1.16.9-mac-arm64.zip",
+   "sha256": "2e6ebb7f9b63cceaa37ee67344dbd66260f7a47715a2c7f31cabe49aea731496",
+   "size": 114306521,
+   "url": "https://aka.doubaocdn.com/s/COUQUkmkn9"
   },
   "win32-x64": {
-   "file": "小鹰看看-1.16.8-win-x64.zip",
-   "sha256": "57bf3e9c974a7870719823b2b0303575081144037f8aca18aa13a9847b8ba44f",
-   "size": 118004469,
+   "file": "小鹰看看-1.16.9-win-x64.zip",
+   "sha256": "0178493216d270a25f11b995674b9628f9a48311c05a2b1cfb6fab9bc38e7724",
+   "size": 118004779,
    "parts": [
     {
-     "url": "https://aka.doubaocdn.com/s/iuvkvVDCfG",
-     "size": 59002234
+     "url": "https://aka.doubaocdn.com/s/BVNHIygvPO",
+     "size": 59002389
     },
     {
-     "url": "https://aka.doubaocdn.com/s/VSd4mM1UZN",
-     "size": 59002235
+     "url": "https://aka.doubaocdn.com/s/dwOocNVjIx",
+     "size": 59002390
     }
    ]
   }
  },
- "file": "小鹰看看-1.16.8-mac-x64.zip",
- "sha256": "c0647eb99d9f7c892c291cdc53b48fffe986f4a8715669188bb59c3694d6d7c5",
- "size": 120938065
+ "file": "小鹰看看-1.16.9-mac-x64.zip",
+ "sha256": "f0831ddf40bae7520bd88a0e4ab77777c33cd99275d251dd96fccd9644503ebc",
+ "size": 120938373
 }
