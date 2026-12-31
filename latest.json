@@ -1,28 +1,41 @@
 {
- "version": "1.16.10",
- "notes": "单包直下：三端各一个完整安装包（不再分片）",
+ "version": "1.16.11",
+ "notes": "Windows 改为真安装包（.exe）；三端换全新图标；Mac 提供 dmg 安装",
  "date": "2026-12-31",
  "platforms": {
   "darwin-x64": {
-   "file": "小鹰看看-1.16.10-mac-x64.zip",
-   "sha256": "e008df9eb03588af104aaa1fe2464a94b60f3f164e0bf519f0d47d90a8cad0a6",
-   "size": 120938486,
-   "url": "https://aka.doubaocdn.com/s/N0Vxhov8Co"
+   "file": "小鹰看看-1.16.11-mac-x64.zip",
+   "sha256": "b037e552714ed14157e957af025ed5b614c5c7b33102a3ae7da0be3cbb7d5722",
+   "size": 124457288,
+   "url": "https://aka.doubaocdn.com/s/fsUM28AyPf",
+   "installer": "https://aka.doubaocdn.com/s/sWDJVn2dec",
+   "installerFile": "小鹰看看-1.16.11-mac-x64.dmg",
+   "installerSize": 147727610,
+   "installerSha256": "626e6ee22da70d136e6f407c2994eb52e90525a04da9393bb8ee5f46f0932198"
   },
   "darwin-arm64": {
-   "file": "小鹰看看-1.16.10-mac-arm64.zip",
-   "sha256": "d9cbef002ce84e0e09c2f0612ecd86d7b3d477cb2492084256632f8b9688c729",
-   "size": 114306636,
-   "url": "https://aka.doubaocdn.com/s/q3r4yzj8u6"
+   "file": "小鹰看看-1.16.11-mac-arm64.zip",
+   "sha256": "75e46b11eefe0e7cc130ff1c57bda304902fa76f7c5496a2884a3435d61d76b8",
+   "size": 117825558,
+   "url": "https://aka.doubaocdn.com/s/wDGuaphxpW",
+   "installer": "https://aka.doubaocdn.com/s/251XZkgmDj",
+   "installerFile": "小鹰看看-1.16.11-mac-arm64.dmg",
+   "installerSize": 139566770,
+   "installerSha256": "4185ee5404a5360a199009230ce94fb51cd10abad15251e902d1ac8e39a54669"
   },
   "win32-x64": {
-   "file": "小鹰看看-1.16.10-win-x64.zip",
-   "sha256": "29d37b4a485e394453d4203b15c024fff030954bc6f1bda7523a914c950dfca7",
-   "size": 118004898,
-   "url": "https://aka.doubaocdn.com/s/2acKfFVJpX"
+   "file": "小鹰看看-1.16.11-win-x64.zip",
+   "sha256": "c1c0e256ac0dda0b756b421b07e8eb486005fb70c99360a82972bb528e85d763",
+   "size": 121387069,
+   "url": "https://aka.doubaocdn.com/s/mkp5MCozFR",
+   "installer": "https://aka.doubaocdn.com/s/wtMFyPL4Td",
+   "installerFile": "小鹰看看-1.16.11-win-x64-安装包.exe",
+   "installerSize": 89211296,
+   "installerSha256": "b2b84e7dd06b08908728db687e61e71a3106f2eb106684cdb1622d8081d5933e"
   }
  },
- "file": "小鹰看看-1.16.10-mac-x64.zip",
- "sha256": "e008df9eb03588af104aaa1fe2464a94b60f3f164e0bf519f0d47d90a8cad0a6",
- "size": 120938486
+ "file": "小鹰看看-1.16.11-mac-x64.zip",
+ "sha256": "b037e552714ed14157e957af025ed5b614c5c7b33102a3ae7da0be3cbb7d5722",
+ "size": 124457288,
+ "url": "https://aka.doubaocdn.com/s/fsUM28AyPf"
 }
