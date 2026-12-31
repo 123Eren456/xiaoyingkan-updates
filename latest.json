@@ -1,45 +1,40 @@
 {
- "version": "1.16.14",
- "notes": "修复：更新包下载完成后不自动重启安装（两端都会自动装好并自己打开）；Win/Mac 图标换成鹰头徽标",
- "date": "2026-12-31",
- "platforms": {
-  "darwin-x64": {
-   "file": "小鹰看看-1.16.14-mac-x64.zip",
-   "sha256": "aaa184fb0f74898e99eb8f5f7d2b04311f9659a154b1575586dc0efefc8f0307",
-   "size": 123741241,
-   "url": "https://aka.doubaocdn.com/s/KzKK2kDt8u",
-   "installer": "https://aka.doubaocdn.com/s/pktlU9f91s",
-   "installerFile": "小鹰看看-1.16.14-mac-x64.dmg",
-   "installerSize": 147120635,
-   "installerSha256": "c3174aa87647fd8229c6a448b2f8a1bd94e5b5cd82c35c3eb09f06637d479adf"
+  "version": "1.16.15",
+  "notes": "安全加固：打开外部链接增加协议白名单；Windows 安装程序带数字签名（自签代码签名证书）；官网新增 Windows 打不开排查指南与安装包校验值。",
+  "date": "2026-12-31",
+  "platforms": {
+    "darwin-arm64": {
+      "file": "小鹰看看-1.16.15-mac-arm64.zip",
+      "url": "https://github.com/123Eren456/xiaoyingkan-updates/releases/download/v1.16.15/xiaoyingkann-1.16.15-mac-arm64.zip",
+      "sha256": "b751c9af1864dc7d7414bed0a418685762208855f1e8d8cbdb0438695ab1a654",
+      "size": 117958167,
+      "installer": "https://github.com/123Eren456/xiaoyingkan-updates/releases/download/v1.16.15/xiaoyingkann-1.16.15-mac-arm64.dmg",
+      "installerFile": "小鹰看看-1.16.15-mac-arm64.dmg",
+      "installerSize": 138987213,
+      "installerSha256": "8aced7aea2e907bbcef50e2ac8de7b651ee92eb8ef6c14154c4972a3d61e962d"
+    },
+    "darwin-x64": {
+      "file": "小鹰看看-1.16.15-mac-x64.zip",
+      "url": "https://github.com/123Eren456/xiaoyingkan-updates/releases/download/v1.16.15/xiaoyingkann-1.16.15-mac-x64.zip",
+      "sha256": "76004e9f6105589b544ac11f83b36f3ab51d1963d6feba6a5d273ebc646e6dde",
+      "size": 124559075,
+      "installer": "https://github.com/123Eren456/xiaoyingkan-updates/releases/download/v1.16.15/xiaoyingkann-1.16.15-mac-x64.dmg",
+      "installerFile": "小鹰看看-1.16.15-mac-x64.dmg",
+      "installerSize": 147007662,
+      "installerSha256": "11751eedb9f2f415882ba9434d3b423995a4b9d4e3d3bfbd7812280f9432a783"
+    },
+    "win32-x64": {
+      "file": "小鹰看看-1.16.15-win-x64.zip",
+      "url": "https://github.com/123Eren456/xiaoyingkan-updates/releases/download/v1.16.15/xiaoyingkann-1.16.15-win-x64.zip",
+      "sha256": "60f09bf8c5f0121346c1b97b1d5a5d610d838345185e02e3318f85fff10d8986",
+      "size": 121005615,
+      "installer": "https://github.com/123Eren456/xiaoyingkan-updates/releases/download/v1.16.15/xiaoyingkann-1.16.15-win-x64-setup.exe",
+      "installerFile": "小鹰看看-1.16.15-win-x64-setup.exe",
+      "installerSize": 88578328,
+      "installerSha256": "16bce181f3c73bfb020a0f1e49819ae4d04149b255fe105a6666faaf24ec8a5b"
+    }
   },
-  "darwin-arm64": {
-   "file": "小鹰看看-1.16.14-mac-arm64.zip",
-   "sha256": "7cb4c6183a9387167f5675986aa0dab82575b270a18bf395c4be77453fb6ee21",
-   "size": 117109512,
-   "url": "https://aka.doubaocdn.com/s/MaIJiO6r11",
-   "installer": "https://aka.doubaocdn.com/s/G3USx04ftL",
-   "installerFile": "小鹰看看-1.16.14-mac-arm64.dmg",
-   "installerSize": 138958923,
-   "installerSha256": "d70ccdcda3a4b90291318ec6c44a856d94a24f500241eea63d0ef7bd8140de6b"
-  },
-  "win32-x64": {
-   "file": "小鹰看看-1.16.14-win-x64.zip",
-   "sha256": "f5a26a51b86ed123aadddba24b5577e53dfc991f2e39e489bf08ea9e1516aa01",
-   "size": 120976447,
-   "url": "https://aka.doubaocdn.com/s/gGGAFItsda",
-   "installer": "https://aka.doubaocdn.com/s/xZ0D940U8U",
-   "installerFile": "小鹰看看-1.16.14-win-x64-setup.exe",
-   "installerSize": 88820868,
-   "installerSha256": "d25f98d23798f7c43e508f9b046aea81349cb0e1891706378be3833e19f62c8e"
-  }
- },
- "file": "小鹰看看-1.16.14-mac-x64.zip",
- "sha256": "aaa184fb0f74898e99eb8f5f7d2b04311f9659a154b1575586dc0efefc8f0307",
- "size": 123741241,
- "url": "https://aka.doubaocdn.com/s/KzKK2kDt8u",
- "installer": "https://aka.doubaocdn.com/s/pktlU9f91s",
- "installerFile": "小鹰看看-1.16.14-mac-x64.dmg",
- "installerSize": 147120635,
- "installerSha256": "c3174aa87647fd8229c6a448b2f8a1bd94e5b5cd82c35c3eb09f06637d479adf"
+  "file": "小鹰看看-1.16.15-mac-x64.zip",
+  "sha256": "76004e9f6105589b544ac11f83b36f3ab51d1963d6feba6a5d273ebc646e6dde",
+  "size": 124559075
 }
