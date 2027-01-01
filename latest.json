@@ -1,38 +1,40 @@
 {
   "version": "1.16.17",
-  "notes": "修复 Windows 查词卡片底部按钮被裁切：释义再长也不会把「加入生词本 / 高亮此词 / 朗读 / 出现的句子」挤出屏幕，卡片自动贴回窗口内，释义区自己滚动。",
+  "notes": "修复 Windows 自动更新后无法启动的问题（更新包目录层级兼容 + 更新脚本容错）；Windows 安装程序带数字签名。",
   "date": "2027-01-01",
   "platforms": {
-    "darwin-x64": {
-      "url": "https://aka.doubaocdn.com/s/VFDjKM5FHK",
-      "file": "小鹰看看-1.16.17-mac-x64.zip",
-      "sha256": "099108fbd25c3396c2cd7da1dffc33ca6b7adf543a2bc270be27e4b269dface3",
-      "size": 123742073,
-      "installer": "https://aka.doubaocdn.com/s/ydzyVNeuO9",
-      "installerFile": "小鹰看看-1.16.17-mac-x64.dmg",
-      "installerSize": 147121554
-    },
     "darwin-arm64": {
-      "url": "https://aka.doubaocdn.com/s/XrfUHVUxso",
       "file": "小鹰看看-1.16.17-mac-arm64.zip",
-      "sha256": "a4995eb9b2785ce83a4796d48f525d648b170762f29a58de913c9b5d7d0f0c92",
-      "size": 117110345,
-      "installer": "https://aka.doubaocdn.com/s/6WHv4D6y4U",
+      "url": "https://github.com/123Eren456/xiaoyingkan-updates/releases/download/v1.16.17/xiaoyingkann-1.16.17-mac-arm64.zip",
+      "sha256": "40f827af5deaffca6f478a2d0d6519165a987c22374d0e766db4ca02304e9415",
+      "size": 117958957,
+      "installer": "https://github.com/123Eren456/xiaoyingkan-updates/releases/download/v1.16.17/xiaoyingkann-1.16.17-mac-arm64.dmg",
       "installerFile": "小鹰看看-1.16.17-mac-arm64.dmg",
-      "installerSize": 138960392
+      "installerSize": 138984890,
+      "installerSha256": "9ee2502e5846c085296ba0404871628a2dc59a1ce5d6472451a73709df58bc49"
+    },
+    "darwin-x64": {
+      "file": "小鹰看看-1.16.17-mac-x64.zip",
+      "url": "https://github.com/123Eren456/xiaoyingkan-updates/releases/download/v1.16.17/xiaoyingkann-1.16.17-mac-x64.zip",
+      "sha256": "d8c0cb8f60e2751a156270244f1416732dcf797145404eaca8036d4b2e4f0c79",
+      "size": 124559872,
+      "installer": "https://github.com/123Eren456/xiaoyingkan-updates/releases/download/v1.16.17/xiaoyingkann-1.16.17-mac-x64.dmg",
+      "installerFile": "小鹰看看-1.16.17-mac-x64.dmg",
+      "installerSize": 147008582,
+      "installerSha256": "eb778583bc490d5655c671ab4e4c1aaccbbceb1088a142dab580536a4588d097"
     },
     "win32-x64": {
-      "url": "https://aka.doubaocdn.com/s/buwUV0UOZc",
       "file": "小鹰看看-1.16.17-win-x64.zip",
-      "sha256": "d117ee0283697ab9c6390990b12b6c276bfa94e54b8f599e33be978a3045adae",
-      "size": 120977283,
-      "installer": "https://aka.doubaocdn.com/s/nXuqSfGXWj",
+      "url": "https://github.com/123Eren456/xiaoyingkan-updates/releases/download/v1.16.17/xiaoyingkann-1.16.17-win-x64.zip",
+      "sha256": "a7fd9380feaf204b68b77c0547d344d8b26958fc0af5329a74b577e533e96943",
+      "size": 120979419,
+      "installer": "https://github.com/123Eren456/xiaoyingkan-updates/releases/download/v1.16.17/xiaoyingkann-1.16.17-win-x64-setup.exe",
       "installerFile": "小鹰看看-1.16.17-win-x64-setup.exe",
-      "installerSize": 88569578,
-      "installerSha256": "911c5f7cb10c563b6bd28c65587566eda3334d25db76ab4f3d64918fb22257f7"
+      "installerSize": 88577472,
+      "installerSha256": "db0e2653d6d825cee4c4c1a3e7e4db45a07d2d65c4ec6adb152720df5cd32fe2"
     }
   },
   "file": "小鹰看看-1.16.17-mac-x64.zip",
-  "sha256": "099108fbd25c3396c2cd7da1dffc33ca6b7adf543a2bc270be27e4b269dface3",
-  "size": 123742073
+  "sha256": "d8c0cb8f60e2751a156270244f1416732dcf797145404eaca8036d4b2e4f0c79",
+  "size": 124559872
 }
