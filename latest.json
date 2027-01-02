@@ -1,40 +1,40 @@
 {
-  "version": "1.16.19",
-  "notes": "新增：点击单词卡片一键复制单词；播放器解不动的视频一键转 H.264 后播放（需系统装有 ffmpeg，没有时仍可用系统播放器打开）。",
+  "version": "1.16.20",
+  "notes": "修复 Windows 自动更新偶发失败：启动判定改为按真实进程轮询 45 秒（不再因杀软扫描慢而误判回滚），回滚全程容错，解压/拷贝均有兜底。",
   "date": "2027-01-02",
   "platforms": {
     "darwin-arm64": {
-      "file": "小鹰看看-1.16.19-mac-arm64.zip",
-      "url": "https://github.com/123Eren456/xiaoyingkan-updates/releases/download/v1.16.19/xiaoyingkann-1.16.19-mac-arm64.zip",
-      "sha256": "e13a46891204844241c2dd7376fa15e8ec845840a2e8a0c4b8665a921e38955d",
-      "size": 117960377,
-      "installer": "https://github.com/123Eren456/xiaoyingkan-updates/releases/download/v1.16.19/xiaoyingkann-1.16.19-mac-arm64.dmg",
-      "installerFile": "小鹰看看-1.16.19-mac-arm64.dmg",
-      "installerSize": 138985596,
-      "installerSha256": "d3daf454e60299de506514ff9b46cf97d27453e8267a6858634376d61bb226fb"
+      "file": "小鹰看看-1.16.20-mac-arm64.zip",
+      "url": "https://github.com/123Eren456/xiaoyingkan-updates/releases/download/v1.16.20/xiaoyingkann-1.16.20-mac-arm64.zip",
+      "sha256": "1df2f2d8681921ce6d75e76110385c1125a817d1dc3d9a8c09f571a87df8ae9e",
+      "size": 117960907,
+      "installer": "https://github.com/123Eren456/xiaoyingkan-updates/releases/download/v1.16.20/xiaoyingkann-1.16.20-mac-arm64.dmg",
+      "installerFile": "小鹰看看-1.16.20-mac-arm64.dmg",
+      "installerSize": 138986212,
+      "installerSha256": "b676fd380c8f1461df35240f8803d585b0d5804cdb96eeae2ee497a29a49040b"
     },
     "darwin-x64": {
-      "file": "小鹰看看-1.16.19-mac-x64.zip",
-      "url": "https://github.com/123Eren456/xiaoyingkan-updates/releases/download/v1.16.19/xiaoyingkann-1.16.19-mac-x64.zip",
-      "sha256": "3630250b3067bd8ce11218c040b4bbd061c000dbe02352ac91e72e5c91f1976f",
-      "size": 124561293,
-      "installer": "https://github.com/123Eren456/xiaoyingkan-updates/releases/download/v1.16.19/xiaoyingkann-1.16.19-mac-x64.dmg",
-      "installerFile": "小鹰看看-1.16.19-mac-x64.dmg",
-      "installerSize": 147045428,
-      "installerSha256": "b5ab63662e16538cdf7de865fbeed17ce5d47f98b49be53e7bf2952ab5dc97c5"
+      "file": "小鹰看看-1.16.20-mac-x64.zip",
+      "url": "https://github.com/123Eren456/xiaoyingkan-updates/releases/download/v1.16.20/xiaoyingkann-1.16.20-mac-x64.zip",
+      "sha256": "0b64cb39dcf30046951f56d6ee7196cdbbf8044c1e38af5670a064df3983239e",
+      "size": 124561823,
+      "installer": "https://github.com/123Eren456/xiaoyingkan-updates/releases/download/v1.16.20/xiaoyingkann-1.16.20-mac-x64.dmg",
+      "installerFile": "小鹰看看-1.16.20-mac-x64.dmg",
+      "installerSize": 143078382,
+      "installerSha256": "a0a9bdce3c8b55554f87682ae48cc6ee81625f76fe1e0e15535457eaa8532f38"
     },
     "win32-x64": {
-      "file": "小鹰看看-1.16.19-win-x64.zip",
-      "url": "https://github.com/123Eren456/xiaoyingkan-updates/releases/download/v1.16.19/xiaoyingkann-1.16.19-win-x64.zip",
-      "sha256": "a4b553c779bbc1983a5adfbacba5ee532e3a788b1978323f764d8e3e3c764ca5",
-      "size": 121178327,
-      "installer": "https://github.com/123Eren456/xiaoyingkan-updates/releases/download/v1.16.19/xiaoyingkann-1.16.19-win-x64-setup.exe",
-      "installerFile": "小鹰看看-1.16.19-win-x64-setup.exe",
-      "installerSize": 88668784,
-      "installerSha256": "bf291bff0e3060de356aade580c204806de82eaf1aec0d9485337a7927cca51f"
+      "file": "小鹰看看-1.16.20-win-x64.zip",
+      "url": "https://github.com/123Eren456/xiaoyingkan-updates/releases/download/v1.16.20/xiaoyingkann-1.16.20-win-x64.zip",
+      "sha256": "515d4a5bdb4fd5c4821a756e6ab0b666d1c5943afa53fb00928952dd11fe2d31",
+      "size": 121178874,
+      "installer": "https://github.com/123Eren456/xiaoyingkan-updates/releases/download/v1.16.20/xiaoyingkann-1.16.20-win-x64-setup.exe",
+      "installerFile": "小鹰看看-1.16.20-win-x64-setup.exe",
+      "installerSize": 88669912,
+      "installerSha256": "eb8dfe24d2b14ff0f8bd139084f593d7a058f8ab06cc6a4bd3fb2c4e4a85e10a"
     }
   },
-  "file": "小鹰看看-1.16.19-mac-x64.zip",
-  "sha256": "3630250b3067bd8ce11218c040b4bbd061c000dbe02352ac91e72e5c91f1976f",
-  "size": 124561293
+  "file": "小鹰看看-1.16.20-mac-x64.zip",
+  "sha256": "0b64cb39dcf30046951f56d6ee7196cdbbf8044c1e38af5670a064df3983239e",
+  "size": 124561823
 }
